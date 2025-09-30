@@ -1,0 +1,22 @@
+A:link {font-weight: normal; text-decoration: none}
+A:visited {font-weight: normal; text-decoration: none}
+A:hover { font-weight: normal; color:006600;}
+		
+.formulario {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: xx-small;
+	font-style: normal;
+	line-height: normal;
+	background-color: #FFFFCC;
+	height: 17px;
+	width: auto;
+	margin-bottom: 2px;
+	text-align: left;
+	vertical-align: middle;
+	}
+.fundo {
+	background-attachment: scroll;
+	background-image: url(fundo.jpg);
+	background-repeat: no-repeat;
+	background-position: 0px 0px;
+}
